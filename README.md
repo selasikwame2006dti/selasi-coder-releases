@@ -17,7 +17,7 @@ A full walkthrough (with screenshots) is available at [selasi.dev/install](https
 
 Selasi Coder is a local AI coding agent — point it at a folder on your PC and it reads, writes, and runs commands directly in your project. It also supports autonomous overnight runs, browser automation, and (opt-in) PC control for tasks beyond code.
 
-It talks to the hosted API at `https://selasai.alwaysdata.net/api/coder` — your account, credits, and login are shared with the web app at [selasi.dev](https://selasi.dev).
+Your account, Stamina and sign-in are shared with the web app at [selasi.dev](https://selasi.dev).
 
 ## Auto-updates
 
